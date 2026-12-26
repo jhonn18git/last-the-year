@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Last the Year</title>
+<meta name="description" content="See the month your study money runs out, before you enroll. Free, no account, nothing leaves your browser.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%232740d9'/%3E%3Cpath d='M6 20h20M8 8h4v12H8zM15 13h4v7h-4zM22 20h4v5h-4z' fill='%23fff' stroke='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css"></head><body>
+<header class="w top"><strong>Last the Year</strong><div class="tools">
+<label><span data-t="currency"></span> <input id="cur" maxlength="4" size="4"></label>
+<button id="lang" type="button"></button></div></header>
+<main>
+<section class="w intro"><h1 data-t="h1"></h1><p data-t="lead"></p></section>
+<section class="band"><div class="w"><div id="plans"></div><p class="hint" data-t="tap"></p></div></section>
+<section class="w edit"><h2 data-t="editH"></h2><p data-t="editP"></p>
+<div class="tabs" id="tabs" role="group"></div><form id="form" autocomplete="off"></form></section>
+<section class="w two"><div><h2 data-t="fixH"></h2><p id="fixP"></p><ul id="fixes" class="rows"></ul></div>
+<div><h2 data-t="shockH"></h2><p data-t="shockP"></p><ul id="shocks" class="rows"></ul></div></section>
+<section class="w cmp"><h2 data-t="cmpH"></h2><div class="scroll"><table id="table"></table></div></section>
+<section class="w share"><button id="copy" class="main" type="button" data-t="copy"></button><button id="reset" type="button" data-t="reset"></button><span id="said" role="status"></span><p data-t="priv"></p></section>
+</main>
+<footer class="w"><p data-t="foot"></p><p><a href="https://github.com/jhonn18git/last-the-year" data-t="code"></a></p></footer>
+<script type="module" src="app.js"></script></body></html>
